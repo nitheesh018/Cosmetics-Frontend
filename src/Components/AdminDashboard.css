@@ -1,0 +1,153 @@
+.container {
+  padding: 30px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.toast {
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  border: 1px solid;
+}
+
+.toast-success {
+  background-color: #d4edda;
+  color: #155724;
+  border-color: #c3e6cb;
+}
+
+.toast-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-color: #f5c6cb;
+}
+
+.searchInput {
+  margin-bottom: 20px;
+  padding: 8px;
+  width: 300px;
+}
+
+.productForm {
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.imagePreview {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.flexButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  word-wrap: break-word;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table th:nth-child(1) {
+  width: 30%;
+}
+
+.table th:nth-child(2) {
+  width: 15%;
+}
+
+.table th:nth-child(3) {
+  width: 20%;
+}
+
+.table th:nth-child(4),
+.table td:nth-child(4) {
+  width: 15%;
+  text-align: center;
+}
+
+.table th:nth-child(5),
+.table td:nth-child(5) {
+  width: 20%;
+  text-align: center;
+}
+
+.imageCell {
+  width: 60px;
+  height: 60px;
+  text-align: center;
+}
+
+.imageCell img,
+.imageCell div {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+  background-color: #f0f0f0;
+  display: inline-block;
+  font-size: 0; /* ✅ Prevents alt text from rendering if image fails */
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  min-width: 140px;
+}
+
+.button {
+  padding: 8px 12px;
+  min-width: 60px;
+  max-width: 80px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #d81b60;
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+.pageButton {
+  margin-right: 5px;
+  padding: 6px 12px;
+  background-color: #eee;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+}
+
+.pageButtonActive {
+  background-color: #2196f3;
+  color: #fff;
+}

@@ -1,0 +1,111 @@
+/* src/Components/ProductCard.css */
+
+.product-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border: none;
+  display: block;
+}
+
+.product-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-top: 10px;
+}
+
+.product-price {
+  font-size: 16px;
+  color: #d81b60;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.product-card-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 10px 16px 16px;
+}
+
+.product-link {
+  text-decoration: none;
+  color: white;
+  background-color: #2196f3;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  flex: 1;
+  transition: background-color 0.3s;
+  border: none;
+}
+
+.product-link:hover {
+  background-color: #1976d2;
+}
+
+.add-to-cart-btn {
+  padding: 8px 14px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  flex: 1;
+  transition: background-color 0.3s;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #218838;
+}
+
+/* ✅ Hero-style card for center slider highlight */
+.large-card {
+  width: 640px !important;         /* Bigger card */
+  height: 420px !important;
+  padding: 0 !important;
+  border-radius: 20px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.large-card .product-image.full-card-img {
+  height: 100% !important;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+
+/* Swiper slide transitions */
+.swiper-slide {
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.swiper-slide-active .large-card {
+  transform: scale(1.1);
+  z-index: 2;
+}
+
+.swiper-slide-prev .large-card,
+.swiper-slide-next .large-card {
+  transform: scale(0.92);
+  opacity: 0.85;
+}

@@ -1,0 +1,109 @@
+.auth-page-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.auth-banner {
+  flex: 1;
+  min-height: 100vh;
+  background-color: #f2f2f2;
+}
+
+.auth-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 40px;
+  background-color: #fff;
+}
+
+.auth-toggle {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.auth-toggle button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  background-color: #f2f2f2;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-toggle .active {
+  background-color: #e91e63;
+  color: white;
+}
+
+.auth-form {
+  max-width: 400px;
+  margin: auto;
+  width: 100%;
+}
+
+.auth-form h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.auth-form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-form button:hover {
+  background-color: #d81b60;
+}
+
+.auth-message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 500;
+  color: green;
+}
+
+/* 📱 Mobile Styles */
+@media (max-width: 768px) {
+  .auth-page-container {
+    flex-direction: column;
+  }
+
+  .auth-banner {
+    height: 220px;
+    background-size: cover;
+  }
+
+  .auth-container {
+    padding: 40px 20px;
+  }
+
+  .auth-toggle button {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
