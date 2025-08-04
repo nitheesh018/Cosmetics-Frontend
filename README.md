@@ -21,50 +21,55 @@ See the section about [running tests](https://facebook.github.io/create-react-ap
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# 💄 Cosmetics E-Commerce Frontend
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+This is the **React.js frontend** for a cosmetics e-commerce platform. It allows users to browse beauty products, manage carts, complete checkout, and for admins to manage inventory and users via a modern dashboard.
 
-### `npm run eject`
+## 🌐 Live Preview
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+> Coming soon – deploy using Vercel or Netlify!
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📦 Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **React.js**
+- **React Router DOM**
+- **Axios**
+- **React Toastify**
+- **Swiper.js**
+- **CSS3**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🚀 Features
 
-## Learn More
+### 🛍️ User Features
+- Browse all products
+- Filter by category
+- View product details with images
+- Add to cart and checkout
+- Register/Login as user
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 🛠️ Admin Features
+- Admin login
+- Add, edit, delete products
+- Upload images (file input or URL)
+- Manage categories dynamically
+- View and manage users
+- Live image previews and toast notifications
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🖥️ Getting Started
 
-### Analyzing the Bundle Size
+```bash
+# 1. Clone the repo
+git clone https://github.com/nitheesh018/Cosmetics-Frontend.git
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+# 2. Navigate into the folder
+cd cosmetics-frontend
 
-### Making a Progressive Web App
+# 3. Install dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+# 4. Run the development server
+npm start
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
